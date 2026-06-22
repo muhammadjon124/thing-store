@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+.container{
+    width:1200px;
+    margin:auto;
+}
+
+
+.navbar{
+    background:#000;
+    color:white;
+    padding:20px 0;
+}
+
+.navbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+}
+
+.hero{
+    background:#d87f4a;
+    color:white;
+    text-align:center;
+    padding:80px 0;
+}
+
+.hero h1{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+.products{
+    padding:100px 0;
+}
+
+.product{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:100px;
+    margin-bottom:120px;
+}
+
+.product.reverse{
+    flex-direction:row-reverse;
+}
+
+.product img{
+    width:400px;
+    background:#f5f5f5;
+    padding:40px;
+    border-radius:10px;
+}
+
+.product-content{
+    max-width:450px;
+}
+
+.product-content span{
+    color:#d87f4a;
+    text-transform:uppercase;
+    font-size:14px;
+    letter-spacing:3px;
+}
+
+.product-content h2{
+    margin:15px 0;
+    font-size:40px;
+}
+
+.product-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#d87f4a;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#b96839;
+}
+
+
+.about{
+    padding:100px 0;
+}
+
+.about-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:80px;
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.about-content span{
+    color:#d87f4a;
+}
+
+.about-content p{
+    color:#666;
+    line-height:1.8;
+}
+
+.about img{
+    width:450px;
+    border-radius:10px;
+}
+
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:30px 0;
+}
